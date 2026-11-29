@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hey, I'm Siva Karthick! 👋
 
-<!--
-**siva491685941-star/siva491685941-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.E. Computer Science Engineering Student
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in building practical applications and exploring technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Pursuing B.E. Computer Science Engineering
+- 💻 Learning Python and Java
+- 🤖 Exploring Machine Learning and AI
+- 🌐 Building Full-Stack Projects
+- 🚀 Working on real-world problem-solving projects
+
+### 🛠️ Technologies I'm Exploring
+
+- Python
+- Java
+- JavaScript
+- React
+- HTML & CSS
+- SQL
+- Git & GitHub
+
+### 📌 Featured Project
+
+**FIRST ORDER – Free Fire Guild Management Platform**
+
+A web platform built to manage guild members, Guild Wars, player rankings, achievements and more.
+
+### 🎯 Current Goal
+
+Improving my programming skills, developing meaningful projects and preparing for software development placements.
+
+---
+
+*Learning, building and improving one project at a time.*
